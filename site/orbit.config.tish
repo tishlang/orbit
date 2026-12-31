@@ -9,6 +9,7 @@ export let site = {
   lang: 'en',
   themeColor: '#06070f',
   icon: '/orbit.svg',
+  image: 'https://tishlang.github.io/orbit/og.jpg',
   htmlClass: 'dark',
   trailingSlash: true,
   prefetch: true,
